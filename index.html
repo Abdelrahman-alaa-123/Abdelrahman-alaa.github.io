@@ -1,212 +1,248 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Abdelrahman Alaa - Data Analyst Portfolio</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdelrahman Alaa | Data & BI Analyst</title>
+<meta name="description" content="Data and BI analyst with 3+ years in SQL, ClickHouse, BigQuery and Power BI. Marketing attribution, funnel analytics and trusted datasets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --ink:#14202b; --muted:#53606c; --line:#d5dbe1;
+  --accent:#0f5c63; --accent-ink:#ffffff; --signal:#b86e00; --f1:#0f5c63; --f2:#2f7f86; --f3:#64a3a8; --f4:#a7cdd0;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#10171d; --surface:#17212a; --ink:#e8edf1; --muted:#a2afba; --line:#2b3945;
+  --accent:#6cc3ca; --accent-ink:#0b1519; --signal:#f0b04a; --f1:#6cc3ca; --f2:#4b9fa6; --f3:#35767c; --f4:#265459;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:4px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.top{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.8rem;padding-bottom:.8rem;flex-wrap:wrap}
+header.top strong{font-family:var(--serif);font-size:1.1rem}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.hero{padding:4rem 0 3rem}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.08;margin:0 0 1rem;max-width:18ch;letter-spacing:-.01em}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:40rem;margin:0 0 1.5rem}
+.btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:6px;text-decoration:none;font-weight:600;border:1.5px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.funnel{margin-top:2.6rem;display:grid;gap:.35rem;max-width:36rem}
+.funnel div{padding:.55rem .9rem;border-radius:4px;color:#fff;font-weight:500;font-size:.95rem}
+.funnel div:nth-child(1){width:100%;background:var(--f1)}
+.funnel div:nth-child(2){width:82%;background:var(--f2)}
+.funnel div:nth-child(3){width:64%;background:var(--f3)}
+.funnel div:nth-child(4){width:46%;background:var(--f4);color:#10242a}
+.funnel-note{font-size:.88rem;color:var(--muted);margin:.6rem 0 0}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:600;font-size:1.8rem;margin:0 0 1.4rem}
+h3{font-size:1.08rem;margin:0}
+.job{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;margin-bottom:2.2rem}
+.job .when{color:var(--muted);font-size:.93rem}
+.job ul{margin:.6rem 0 0;padding-left:1.1rem}
+.job li{margin-bottom:.4rem;max-width:48rem}
+.role{color:var(--muted);margin:.1rem 0 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.1rem 1.2rem}
+.box h3{margin-bottom:.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:.12rem .7rem;font-size:.9rem}
+.projects{display:grid;gap:1rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:1.2rem 1.3rem}
+.proj p{margin:.4rem 0 .6rem;max-width:46rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:10.5rem;object-fit:cover;display:block;background:var(--line)}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.02rem}
+.card p{margin:.4rem 0 .8rem;color:var(--muted);font-size:.95rem;flex:1}
+.card .stack{font-size:.88rem;margin:0 0 .5rem;color:var(--muted)}
+.sub{font-size:1.15rem;font-family:var(--serif);margin:2.2rem 0 1rem}
+.proj .stack{color:var(--muted);font-size:.92rem;margin:0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.contact a{display:inline-block;margin:0 1.2rem .5rem 0;font-weight:500}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:700px){.job{grid-template-columns:1fr;gap:.4rem}.cols{grid-template-columns:1fr}.hero{padding-top:2.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="is-preload">
+<body>
+<header class="top"><div class="wrap">
+  <strong>Abdelrahman Alaa</strong>
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
 
-    <!-- Wrapper -->
-    <div id="wrapper" class="fade-in">
+<main>
+<div class="wrap">
+<div class="hero">
+  <h1>I turn raw data into numbers teams agree on.</h1>
+  <p class="lead">Data and BI analyst with 3+ years in SQL, ClickHouse, BigQuery and Power BI. I build the full chain from data model to decision: trusted datasets, live dashboards, and funnel and marketing analytics for growth, sales and supply teams. Based in Cairo, Egypt.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:engabdelrahman133@gmail.com">Email me</a>
+    <a class="btn ghost" href="http://www.linkedin.com/in/abdelrahman-alaa-28069a252">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/Abdelrahman-alaa-123">GitHub</a>
+    <a class="btn ghost" href="https://www.hackerrank.com/profile/engabdelrahman11">HackerRank</a>
+  </div>
+  <div class="funnel" role="img" aria-label="Leads-to-sales funnel I built at Faheem: lead, trial, attendance, paid">
+    <div>Lead</div><div>Trial booked</div><div>Trial attended</div><div>Paid</div>
+  </div>
+  <p class="funnel-note">The funnel I built at Faheem, so sales managers can see which campaigns and agents convert.</p>
+</div>
+</div>
 
-        <!-- Intro -->
-        <div id="intro">
-            <h1>Welcome! I'm Abdelrahman</h1>
-            <p>Data Analyst at Noon skilled in SQL, Google Sheets, Google Studio, Excel, Power BI, Python, and Data Warehousing. I create impactful data solutions and visualizations to drive business decisions. <a href="https://github.com/Abdelrahman-alaa-123">@Abdelrahman-Alaa</a></p>
-            <ul class="actions">
-                <li><a href="#main" class="button icon solid solo fa-arrow-down scrolly">Explore My Work</a></li>
-            </ul>
-        </div>
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
 
-        <!-- Header -->
-        <header id="header">
-            <a href="#intro" class="logo">Abdelrahman Alaa</a>
-        </header>
-
-        <!-- Navigation -->
-        <nav id="nav">
-            <ul class="links">
-                <li class="active"><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <ul class="icons">
-                <li><a href="https://www.linkedin.com/in/abdelrahman-alaa-28069a252/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-                <li><a href="https://github.com/Abdelrahman-alaa-123" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-                <li><a href="https://twitter.com/abdoalaa331" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-            </ul>
-        </nav>
-
-        <!-- Main -->
-        <div id="main">
-
-            <!-- Projects Section -->
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/Healthcare-Dashboard">Healthcare Analysis in Power BI</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/Healthcare-Dashboard" class="image fit"><img src="images/Healthcare.jpg" alt="Healthcare Dashboard" /></a>
-                    <p>Analyzed inpatient and outpatient waiting lists, trends, and specialty profiles.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/Healthcare-Dashboard" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/portfolioproject/tree/main">Covid-19 Data Exploration in SQL</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/portfolioproject/tree/main" class="image fit"><img src="images/covid.jpeg" alt="Covid-19 Data Exploration" /></a>
-                    <p>Developed SQL queries to analyze Covid-19 data using joins, CTEs, and window functions.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/portfolioproject/tree/main" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/ARAKIE/hand_gisture">Hand Gesture Technology for Education</a></h2>
-                    </header>
-                    <a href="https://github.com/ARAKIE/hand_gisture" class="image fit"><img src="images/air_writing.jpg" alt="Hand Gesture Technology" /></a>
-                    <p>Developed machine learning models to enhance the usability of gesture recognition systems.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/ARAKIE/hand_gisture" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/Bike-Sales-Visualiztion">Bike Sales Visualization in Excel</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/Bike-Sales-Visualiztion" class="image fit"><img src="images/bike.jpg" alt="Bike Sales Visualization" /></a>
-                    <p>Created reports and visualizations for business insights using Excel.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/Bike-Sales-Visualiztion" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/My-first-dashboard-">Data Professional Survey in Power BI</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/My-first-dashboard-" class="image fit"><img src="images/survey.jpg" alt="Data Professional Survey" /></a>
-                    <p>Analyzed programming professions across various countries and created detailed reports.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/My-first-dashboard-" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/HR-Data">HR Data Analysis in SQL</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/HR-Data" class="image fit"><img src="images/hr.jpg" alt="HR Data Analysis" /></a>
-                    <p>Explored HR datasets to analyze employee metrics and trends.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/HR-Data" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/Boot-Camp-Project">Boot Camp Project</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/Boot-Camp-Project" class="image fit"><img src="images/boot1.png" alt="Boot Camp Project" /></a>
-                    <p>Used Power BI and Excel to analyze sales data and customer preferences.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/Boot-Camp-Project" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/Pharma-">Pharma Data Analysis</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/Pharma-" class="image fit"><img src="images/patient-special-issue-probiotic-top.jpg" alt="Pharma Data Analysis" /></a>
-                    <p>Created reports on pharmaceutical products and extracted key insights from the data.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/Pharma-" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-                <article>
-                    <header>
-                        <h2><a href="https://github.com/Abdelrahman-alaa-123/German-Cars-Visualization">German Cars Visualization</a></h2>
-                    </header>
-                    <a href="https://github.com/Abdelrahman-alaa-123/German-Cars-Visualization" class="image fit"><img src="images/german.jpg" alt="German Cars Visualization" /></a>
-                    <p>Developed SQL queries and used Excel for data cleaning and visualization.</p>
-                    <ul class="actions special">
-                        <li><a href="https://github.com/Abdelrahman-alaa-123/German-Cars-Visualization" class="button">View Project</a></li>
-                    </ul>
-                </article>
-
-            </section>
-<!-- Summary Section -->
-<section id="summary">
-    <header class="major">
-        <h2>Professional Summary</h2>
-    </header>
-    <p>
-        I am a results-driven Data Analyst at Noon with expertise in SQL, Google Sheets, Google Looker , Power BI, Python, and Google BigQuery. My professional experience includes:
-        <ul>
-            <li><strong>Performance Analysis:</strong> Conducting in-depth analyses to identify root causes and improve operational efficiency.</li>
-            <li><strong>Project Leadership:</strong> Leading enhancement projects to streamline workflows and implement innovative solutions.</li>
-            <li><strong>Demand Forecasting:</strong> Utilizing market analysis to develop accurate demand forecasts and support strategic planning.</li>
-            <li><strong>Data Extraction:</strong> Designing and executing complex queries using Google BigQuery to provide actionable insights.</li>
-            <li><strong>Dashboard Development:</strong> Creating advanced dashboards to visualize key metrics and support data-driven decision-making.</li>
-        </ul>
-    </p>
-</section>
-<!-- Skills Section -->
-<section id="skills">
-    <header class="major">
-        <h2>Skills Overview</h2>
-    </header>
-    <ul>
-        <li><strong>Language Skills:</strong> Arabic (Native), English (Professional Proficiency)</li>
-        <li><strong>Interpersonal Skills:</strong> Analytical Thinking, Effective Communication, Problem Solving, Time Management</li>
-        <li><strong>Programming & Query Languages:</strong> SQL, MySQL, Python, Google BigQuery</li>
-        <li><strong>Data Visualization:</strong> Power BI, Google Sheets, Google Looker, Microsoft Excel</li>
-        <li><strong>Database Management:</strong> RDBMS, Data Warehousing, ETL Processes</li>
-        <li><strong>Statistics & Methodologies:</strong> Statistical Analysis, Agile Methodologies</li>
-    </ul>
-</section>
-
-		
-
-            <!-- Contact Section -->
-            <section id="contact">
-                <header class="major">
-                    <h2>Contact Me</h2>
-                </header>
-                <p>Email: <a href="mailto:engabdelrahman133@gmail.com">engabdelrahman133@gmail.com</a></p>
-                <p>Phone: <a href="tel:+201281135202">(+20) 1281135202</a></p>
-                <ul class="icons">
-                    <li><a href="https://www.linkedin.com/in/abdelrahman-alaa-28069a252/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-                    <li><a href="https://github.com/Abdelrahman-alaa-123" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-                </ul>
-            </section>
-
-        </div>
-
-        <!-- Footer -->
-        <footer id="footer">
-            <p>&copy; 2025 Abdelrahman Alaa. Design by <a href="https://html5up.net">HTML5 UP</a>.</p>
-        </footer>
-
+  <div class="job">
+    <div class="when">May 2026 to present</div>
+    <div>
+      <h3>Business Intelligence Analyst, Faheem</h3>
+      <p class="role">EdTech, online tutoring</p>
+      <ul>
+        <li>Own analytics on a ClickHouse warehouse that mirrors the production database through CDC. Designed SQL views and deduplicated datasets (soft-delete and versioning logic) that act as the single source of truth for reporting.</li>
+        <li>Optimized heavy ClickHouse queries with materialized CTEs, sort-key filtering and scan limits, so large multi-channel reports run reliably with far less memory.</li>
+        <li>Built a unified marketing-performance dataset across all acquisition channels. It reconciles ad spend with backend leads, revenue, trial bookings and new contracts, and feeds a live dashboard for CPL, ROAS, CAC and conversion rate.</li>
+        <li>Found and fixed attribution issues: duplicated cost from join fan-out, undercounted trial bookings, file-parsing errors and untracked spend.</li>
+        <li>Built the CRM analytics layer: lead assignment, contact status, sales-agent performance, trial booking and attendance, and paid conversion.</li>
+        <li>Designed and deployed an internal leads-to-sales funnel dashboard on Vercel, replacing a manual process.</li>
+        <li>Designed the supply reporting suite with business owners: request-to-match funnel, sessions, teacher utilization, and teaching hours by curriculum, subject, grade stage, gender and nationality.</li>
+        <li>Documented table grain, join keys, KPI definitions and known data issues as reusable knowledge for an AI analytics agent.</li>
+      </ul>
     </div>
+  </div>
 
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/jquery.scrollex.min.js"></script>
-    <script src="assets/js/jquery.scrolly.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
+  <div class="job">
+    <div class="when">Apr 2024 to May 2026</div>
+    <div>
+      <h3>Planning and Data Analysis Team Leader, Noon</h3>
+      <ul>
+        <li>Led a planning and analysis team, analyzed logistics performance and identified bottlenecks.</li>
+        <li>Ran root cause analysis to cut delays and improve workflow efficiency.</li>
+        <li>Forecasted demand trends to support inventory planning and procurement.</li>
+        <li>Developed 10+ SQL views that give stakeholders accurate, ready-to-use datasets.</li>
+        <li>Built BigQuery dashboards for real-time decisions, reducing manual reporting by 7 hours per week.</li>
+      </ul>
+    </div>
+  </div>
 
+  <div class="job">
+    <div class="when">Sep 2023 to Feb 2024</div>
+    <div>
+      <h3>Data Analysis Intern</h3>
+      <ul>
+        <li>Designed SQL queries and Power BI dashboards for Mentor Ness and Psyliq.</li>
+        <li>Streamlined data cleaning and presented actionable insights.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="box"><h3>Databases and warehousing</h3><ul class="tags"><li>SQL</li><li>ClickHouse</li><li>BigQuery</li><li>MySQL</li><li>Data modeling</li><li>SQL views</li><li>ETL</li><li>Query optimization</li></ul></div>
+    <div class="box"><h3>BI and visualization</h3><ul class="tags"><li>Power BI</li><li>Looker Studio</li><li>Tableau</li><li>Excel</li><li>Google Sheets</li><li>Vercel dashboards</li></ul></div>
+    <div class="box"><h3>Analytics</h3><ul class="tags"><li>Marketing attribution (CPL, ROAS, CAC)</li><li>Funnel analysis</li><li>CRM and sales analytics</li><li>KPI definition</li><li>Forecasting</li><li>Root cause analysis</li></ul></div>
+    <div class="box"><h3>Programming and ways of working</h3><ul class="tags"><li>Python</li><li>Data cleaning</li><li>Statistical analysis</li><li>Team leadership</li><li>Stakeholder communication</li><li>Time management</li><li>Agile methodologies</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <h3 class="sub" style="margin-top:0">Work projects</h3>
+  <div class="projects">
+    <article class="proj">
+      <h3>Marketing performance dataset</h3>
+      <p>One dataset that reconciles ad spend with leads, revenue, trial bookings and new contracts across every acquisition channel, so the team compares channels on one set of numbers. Built at Faheem, so the data is private.</p>
+      <p class="stack">ClickHouse, SQL, attribution, live dashboard</p>
+    </article>
+    <article class="proj">
+      <h3>Leads-to-sales funnel dashboard</h3>
+      <p>Internal dashboard (lead, trial, attendance, paid) deployed on Vercel. It replaced a manual process and shows sales managers which campaigns and agents convert. Built at Faheem, so the data is private.</p>
+      <p class="stack">SQL, Vercel, funnel analytics</p>
+    </article>
+  </div>
+  <h3 class="sub">Portfolio projects</h3>
+  <div class="grid">
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/Healthcare-Dashboard" tabindex="-1" aria-hidden="true"><img src="images/Healthcare.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Healthcare analysis</h3><p>Inpatient and outpatient waiting lists, trends and specialty profiles, to spot service bottlenecks early.</p><p class="stack">Power BI</p><a href="https://github.com/Abdelrahman-alaa-123/Healthcare-Dashboard">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/Boot-Camp-Project" tabindex="-1" aria-hidden="true"><img src="images/boot1.png" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Boot Camp project</h3><p>Sales data and customer preferences analysed with data cleaning, transformation and modelling.</p><p class="stack">Power BI, Excel, SQL</p><a href="https://github.com/Abdelrahman-alaa-123/Boot-Camp-Project">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/portfolioproject/tree/main" tabindex="-1" aria-hidden="true"><img src="images/covid.jpeg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Covid-19 data exploration</h3><p>SQL queries using joins, CTEs and window functions to explore Covid-19 data.</p><p class="stack">SQL</p><a href="https://github.com/Abdelrahman-alaa-123/portfolioproject/tree/main">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/HR-Data" tabindex="-1" aria-hidden="true"><img src="images/hr.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>HR data analysis</h3><p>Employee metrics and trends explored from HR datasets.</p><p class="stack">SQL</p><a href="https://github.com/Abdelrahman-alaa-123/HR-Data">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/My-first-dashboard-" tabindex="-1" aria-hidden="true"><img src="images/survey.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Data professional survey</h3><p>Programming professions across countries, with detailed reports.</p><p class="stack">Power BI</p><a href="https://github.com/Abdelrahman-alaa-123/My-first-dashboard-">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/Bike-Sales-Visualiztion" tabindex="-1" aria-hidden="true"><img src="images/bike.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Bike sales visualization</h3><p>Reports and visuals for business insights from sales data.</p><p class="stack">Excel</p><a href="https://github.com/Abdelrahman-alaa-123/Bike-Sales-Visualiztion">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/German-Cars-Visualization" tabindex="-1" aria-hidden="true"><img src="images/german.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>German cars visualization</h3><p>Data cleaning with SQL and visualization in Excel.</p><p class="stack">SQL, Excel</p><a href="https://github.com/Abdelrahman-alaa-123/German-Cars-Visualization">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/Abdelrahman-alaa-123/Pharma-" tabindex="-1" aria-hidden="true"><img src="images/patient-special-issue-probiotic-top.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Pharma data analysis</h3><p>Reports on pharmaceutical products with key insights extracted from the data.</p><p class="stack">Data analysis</p><a href="https://github.com/Abdelrahman-alaa-123/Pharma-">View project on GitHub</a></div>
+      </article>
+      <article class="card">
+        <a href="https://github.com/ARAKIE/hand_gisture" tabindex="-1" aria-hidden="true"><img src="images/air_writing.jpg" alt="" loading="lazy" onerror="this.style.display='none'"></a>
+        <div class="body"><h3>Hand gesture technology for education</h3><p>Machine-learning models that recognise hand gestures for accessible learning. Graduation project, graded A+.</p><p class="stack">Machine learning, Python</p><a href="https://github.com/ARAKIE/hand_gisture">View project on GitHub</a></div>
+      </article>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="cols">
+    <div>
+      <h2>Education</h2>
+      <h3>B.Sc. in Computer Science and Artificial Intelligence</h3>
+      <p class="role">Faculty of Computer Science, Benha, Egypt (2019 to 2023)</p>
+      <p>Graduation project graded A+.</p>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <p>Arabic (native)<br>English (professional)</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>Open to senior data analyst roles. The quickest way to reach me is email.</p>
+  <a href="mailto:engabdelrahman133@gmail.com">engabdelrahman133@gmail.com</a>
+  <a href="tel:+201281135202">+20 128 113 5202</a>
+  <a href="http://www.linkedin.com/in/abdelrahman-alaa-28069a252">LinkedIn</a>
+  <a href="https://github.com/Abdelrahman-alaa-123">GitHub</a>
+  <a href="https://www.hackerrank.com/profile/engabdelrahman11">HackerRank</a>
+  <a href="https://twitter.com/abdoalaa331">Twitter</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">Abdelrahman Alaa, Cairo, Egypt</div></footer>
 </body>
 </html>
